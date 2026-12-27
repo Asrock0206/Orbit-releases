@@ -22,6 +22,11 @@
 - 更新率 30～240，Vulkan、OpenGL、2D 三種繪圖方式可以切換。
 - 能執行只有 ARM64 版的 App。
 
+**手機遠端**
+- 在家裡的 Wi-Fi 用 Android 手機看模擬器畫面、直接用手指操作，也能啟動和關閉模擬器。
+- 手機要先配對（核對兩邊的 6 位數字），連線全程加密，預設關閉。
+- 手機版 App：下載 [OrbitRemote.apk](https://github.com/E1024181016/Orbit-releases/releases/latest/download/OrbitRemote.apk)（Android 7 以上），再到多開器按「遠端」。
+
 **可以擴充**
 - **模組**：把自己的工具放進資料夾，就能跟著指定的模擬器一起啟動，管理畫面直接開在 Orbit 裡。
 - **命令列**：`orbit list`、`launch`、`quit`、`installapp`、`runapp`…，方便寫批次檔。
