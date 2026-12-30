@@ -23,9 +23,11 @@
 - 能執行只有 ARM64 版的 App。
 
 **手機遠端**
-- 在家裡的 Wi-Fi 用 Android 手機看模擬器畫面、直接用手指操作，也能啟動和關閉模擬器。
+- 用手機看模擬器畫面、直接用手指操作，也能啟動和關閉模擬器、看模組、聊天。
+- **Android**：下載 [OrbitRemote.apk](https://github.com/E1024181016/Orbit-releases/releases/latest/download/OrbitRemote.apk)（Android 7 以上），在家裡同一個 Wi-Fi 就能用。
+- **iPhone**（iOS 15 以上）：不用安裝。多開器按「遠端」→「在外面也能用」→「配對新手機」，用相機掃 QR Code，再加到主畫面。可以打字，也能輸入中文。
+- 在外面用、iPhone 版和掃碼配對，需要跟提供 Orbit 給你的人拿通行密碼。iOS 15 只能直接連線，有些網路（例如用別支手機分享的）會看不到畫面。
 - 手機要先配對（核對兩邊的 6 位數字），連線全程加密，預設關閉。
-- 手機版 App：下載 [OrbitRemote.apk](https://github.com/E1024181016/Orbit-releases/releases/latest/download/OrbitRemote.apk)（Android 7 以上），再到多開器按「遠端」。
 
 **可以擴充**
 - **模組**：把自己的工具放進資料夾，就能跟著指定的模擬器一起啟動，管理畫面直接開在 Orbit 裡。
@@ -66,5 +68,6 @@
 
 - `gfxstream_backend.dll` 編譯自 Google 的 [gfxstream](https://android.googlesource.com/platform/hardware/google/gfxstream)（有修改），授權見 `LICENSE-gfxstream.txt`。
 - ASTC 貼圖解碼改寫自 [Mesa](https://gitlab.freedesktop.org/mesa/mesa)（MIT 授權），授權見 `LICENSE-mesa-astc.txt`。
+- iPhone 的直接連線使用 [str0m](https://github.com/algesten/str0m)（MIT／Apache-2.0 授權）。
 
 這裡不含原始碼。
